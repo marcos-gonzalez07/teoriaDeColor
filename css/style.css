@@ -19,3 +19,7 @@ main{
     background-color: aliceblue;
     opacity: 0.5;
 }
+
+.colorBoton{
+    background-color: transparent;
+}
